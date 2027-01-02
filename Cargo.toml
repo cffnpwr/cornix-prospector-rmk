@@ -63,7 +63,7 @@ embedded-hal = "=1.0.0"
 embedded-hal-bus = { version = "=0.3.0", features = ["async"] }
 u8g2-fonts = "=0.9.1"
 
-embassy-time = { version = "=0.5.1", features = [
+embassy-time = { version = "=0.5.2", features = [
   "defmt",
   "defmt-timestamp-uptime",
   "tick-hz-32_768",
