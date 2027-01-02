@@ -12,7 +12,7 @@ permissions: {}
 
 jobs:
   commitlint:
-    uses: cffnpwr/actions/.github/workflows/commitlint.yaml@a800e11a5f6bdfeeb2e96074a90e00e7019d721f # main
+    uses: cffnpwr/actions/.github/workflows/commitlint.yaml@01c70b482099ad203988e94bc4d6ef0ab74a5c2d # main
     permissions:
       contents: read
       actions: read
